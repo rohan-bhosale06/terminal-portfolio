@@ -20,354 +20,309 @@
 <meta name="twitter:image" content="https://rohanbhosale.dev/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4.0.3">
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 
 <canvas id="rain" aria-hidden="true"></canvas>
-<div class="crt-boot" id="crtBoot" aria-hidden="true"></div>
-<div class="crt-overlay"></div>
 
-<div class="page">
-  <div class="terminal">
-
-    <!-- window chrome -->
-    <div class="chrome">
-      <div class="dots">
-        <span class="dot dot-red"></span>
-        <span class="dot dot-yellow"></span>
-        <span class="dot dot-green"></span>
-      </div>
-      <div class="chrome-title">rohan@kl: ~/portfolio — zsh</div>
-      <div class="chrome-status"><span class="pulse"></span>connected</div>
-    </div>
-
-    <!-- body -->
-    <div class="body">
-
-      <!-- sidebar -->
-      <aside class="sidebar">
-        <div class="profile-card">
-          <div class="profile-row">
-            <div class="avatar">RB</div>
-            <div class="profile-meta">
-              <div class="profile-name">Rohan Bhosale</div>
-              <div class="profile-role">software engineer</div>
-            </div>
-          </div>
-          <div class="availability"><span class="pulse"></span>available for work</div>
-        </div>
-
-        <nav class="nav" id="nav">
-          <div class="nav-label">navigation</div>
-          <div class="nav-item" data-target="about"><span class="nav-k">01</span><span class="nav-arrow">›</span><span>about</span></div>
-          <div class="nav-item" data-target="experience"><span class="nav-k">02</span><span class="nav-arrow">›</span><span>experience</span></div>
-          <div class="nav-item" data-target="projects"><span class="nav-k">03</span><span class="nav-arrow">›</span><span>projects</span></div>
-          <div class="nav-item" data-target="skills"><span class="nav-k">04</span><span class="nav-arrow">›</span><span>skills</span></div>
-          <div class="nav-item" data-target="github"><span class="nav-k">05</span><span class="nav-arrow">›</span><span>github</span></div>
-          <div class="nav-item" data-target="education"><span class="nav-k">06</span><span class="nav-arrow">›</span><span>education</span></div>
-          <div class="nav-item" data-target="now"><span class="nav-k">07</span><span class="nav-arrow">›</span><span>now</span></div>
-          <div class="nav-item" data-target="contact"><span class="nav-k">08</span><span class="nav-arrow">›</span><span>contact</span></div>
-        </nav>
-
-        <div class="links">
-          <div class="nav-label">links</div>
-          <a href="https://github.com/rohan-bhosale06" target="_blank" rel="noopener">→ github</a>
-          <a href="https://www.linkedin.com/in/rohan-bhosale-708876155" target="_blank" rel="noopener">→ linkedin</a>
-          <a href="mailto:rohanbbhosale06@gmail.com">→ email</a>
-          <span class="version">v3.0.0 — kuala lumpur, my</span>
-        </div>
-      </aside>
-
-      <!-- main terminal output -->
-      <main class="main" id="main">
-
-        <!-- boot -->
-        <div class="boot" id="boot"></div>
-
-        <!-- ABOUT -->
-        <section id="sec-about" class="section">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>whoami --verbose</span></div>
-          <h1 class="sr-only">Rohan Bhosale — Software Engineer</h1>
-          <pre class="hero-ascii" aria-hidden="true">██████╗  ██████╗ ██╗  ██╗ █████╗ ███╗   ██╗
-██╔══██╗██╔═══██╗██║  ██║██╔══██╗████╗  ██║
-██████╔╝██║   ██║███████║███████║██╔██╗ ██║
-██╔══██╗██║   ██║██╔══██║██╔══██║██║╚██╗██║
-██║  ██║╚██████╔╝██║  ██║██║  ██║██║ ╚████║
-╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝
-
-██████╗ ██╗  ██╗ ██████╗ ███████╗ █████╗ ██╗     ███████╗
-██╔══██╗██║  ██║██╔═══██╗██╔════╝██╔══██╗██║     ██╔════╝
-██████╔╝███████║██║   ██║███████╗███████║██║     █████╗
-██╔══██╗██╔══██║██║   ██║╚════██║██╔══██║██║     ██╔══╝
-██████╔╝██║  ██║╚██████╔╝███████║██║  ██║███████╗███████╗
-╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝</pre>
-          <div class="hero-name" aria-hidden="true">ROHAN BHOSALE</div>
-          <div class="hero-tag">software engineer · rest apis + aws serverless · 6+ yrs</div>
-          <div class="hero-blurb">
-            Results-driven software engineer specializing in REST API development and AWS cloud architecture for OTT / streaming platforms. I design and ship serverless subscription systems serving 1.5M+ users, cut operational cost by 60% through infrastructure optimization, and lead integrations with major streaming partners — all while keeping code quality high through test-driven development.
-          </div>
-          <div class="stat-grid">
-            <div class="stat"><div class="stat-label">location</div><div class="stat-val">Kuala Lumpur, MY</div></div>
-            <div class="stat"><div class="stat-label">focus</div><div class="stat-val">Serverless backend</div></div>
-            <div class="stat"><div class="stat-label">scale</div><div class="stat-val">1.5M+ users</div></div>
-            <div class="stat"><div class="stat-label">cert</div><div class="stat-val">AWS Dev Associate</div></div>
-          </div>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section id="sec-experience" class="section">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>cat experience.log</span></div>
-
-          <div class="card card-tagged">
-            <span class="card-tag">─ experience.log ─</span>
-            <div class="entry-head">
-              <div class="entry-title">Software Engineer</div>
-              <div class="entry-date">Apr 2022 — Present</div>
-            </div>
-            <div class="entry-sub">Tata Consultancy Services (TCS) · Kuala Lumpur, MY</div>
-            <ul class="entry-list">
-              <li>Architected a unified subscription-lifecycle platform (activation, enrollment, suspension, renewal, termination) for OTT services serving 1.5M+ Astro users.</li>
-              <li>Led integration with 6+ premium OTT partners incl. Netflix, Disney+, HBO GO, IQIYI &amp; TVB — designing seamless API integration points.</li>
-              <li>Engineered serverless solutions on AWS Lambda, DynamoDB, SQS, API Gateway, ElastiCache &amp; CloudWatch — <span class="hl-green">60% reduction</span> in operational cost.</li>
-              <li>Designed a key-rotation lifecycle: three-phase state machine with configurable grace periods and zero-downtime JWT credential transitions.</li>
-              <li>Architected a configuration layer with customizable rule sets to govern subscription workflows — flexible, partner-specific logic without code changes.</li>
-              <li>Implemented Redis caching + New Relic APM, cutting API response times to <span class="hl-green">under 500ms</span>.</li>
-              <li>Established integration testing protocols with Jest &amp; Mocha, ensuring code reliability prior to production deployment.</li>
-              <li><span class="hl-green">Excellence Award</span> for Project Delivery — recognized for consistently meeting aggressive timelines on-time.</li>
-            </ul>
-          </div>
-
-          <div class="card" style="margin-bottom:0">
-            <div class="entry-head">
-              <div class="entry-title">Junior Software Engineer</div>
-              <div class="entry-date">Dec 2019 — Mar 2022</div>
-            </div>
-            <div class="entry-sub">Angular Minds · Pune, IN</div>
-            <ul class="entry-list">
-              <li>Built robust backend applications in JavaScript, Node.js, TypeScript, Express &amp; MongoDB.</li>
-              <li>Led migration of legacy .NET APIs to modern Node.js — <span class="hl-green">30% efficiency gain</span> within 6 months.</li>
-              <li>Established API testing strategies and CI/CD pipelines to accelerate release cycles.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="sec-projects" class="section">
-          <div class="prompt-line" style="margin-bottom:6px"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>cat ~/work/projects.log</span></div>
-          <div class="section-sub">internal systems · Tata Consultancy Services (TCS) · proprietary, no public repo</div>
-
-          <div class="card" style="margin-bottom:14px">
-            <div class="entry-head">
-              <div class="entry-title">Digital Entitlement System (DES-2)</div>
-              <span class="badge badge-work">internal · TCS</span>
-            </div>
-            <div class="entry-sub">Astro Malaysia · OTT subscription platform</div>
-            <ul class="entry-list">
-              <li>Developed a sophisticated middleware platform integrating with multiple OTT platforms to manage subscription services for 1.5M+ Astro users.</li>
-              <li>Implemented and maintained API connections with Netflix, Disney+, IQIYI, HBO GO, TVB, VIU &amp; other premium streaming services.</li>
-            </ul>
-            <div class="tag-row" style="margin-top:12px">
-              <span class="tag">Node.js</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">API Gateway</span><span class="tag">Redis</span><span class="tag">JWT Auth</span>
-            </div>
-          </div>
-
-          <div class="card" style="margin-bottom:36px">
-            <div class="entry-head">
-              <div class="entry-title">Quotation Manager — Legacy Modernization</div>
-              <span class="badge badge-work">internal · TCS</span>
-            </div>
-            <div class="entry-sub">.NET → Node.js migration &amp; database redesign</div>
-            <ul class="entry-list">
-              <li>Spearheaded migration of legacy .NET APIs to a Node.js architecture, redesigning the database schema and API structure.</li>
-              <li>Optimized data access patterns — <span class="hl-green">30% faster</span> response times.</li>
-            </ul>
-            <div class="tag-row" style="margin-top:12px">
-              <span class="tag">Node.js</span><span class="tag">.NET Migration</span><span class="tag">REST APIs</span><span class="tag">Database Redesign</span>
-            </div>
-          </div>
-
-          <div class="prompt-line" style="margin-bottom:6px"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>gh repo list rohan-bhosale06</span></div>
-          <div class="section-sub">personal &amp; open-source · total 4 public repositories</div>
-          <div class="project-grid">
-
-            <a class="project-card" href="https://github.com/rohan-bhosale06/signal-backend" target="_blank" rel="noopener">
-              <div class="project-head">
-                <span class="project-name">~/signal-backend</span>
-                <span class="badge badge-green">AI engine</span>
-              </div>
-              <div class="project-desc">Scraper &amp; AI processing engine for <span class="emph">Signal-to-Noise</span> — a curated tech digest. Two-tier GPT-4o-mini noise filter, structured highlights &amp; semantic search over pgvector (HNSW).</div>
-              <div class="project-note">9 scrapers · BullMQ workers · Clerk auth · rate limiting</div>
-              <div class="tag-row">
-                <span class="tag">Bun</span><span class="tag">Elysia</span><span class="tag">Drizzle</span><span class="tag">Postgres+pgvector</span><span class="tag">OpenAI</span>
-              </div>
-            </a>
-
-            <a class="project-card" href="https://github.com/rohan-bhosale06/ide-sync" target="_blank" rel="noopener">
-              <div class="project-head">
-                <span class="project-name">~/ide-sync</span>
-                <span class="badge badge-amber">v0.5.0</span>
-              </div>
-              <div class="project-desc">CLI that syncs extensions <span class="emph">and full IDE config</span> across VS Code-family editors (Cursor, Windsurf, Kiro…) with a background daemon, comment-preserving 3-way merge &amp; fork-translation.</div>
-              <div class="project-note">watch daemon · OS service install · 187 tests</div>
-              <div class="tag-row">
-                <span class="tag">TypeScript</span><span class="tag">Commander</span><span class="tag">chokidar</span><span class="tag">simple-git</span>
-              </div>
-            </a>
-
-            <a class="project-card" href="https://github.com/rohan-bhosale06/signal-frontend" target="_blank" rel="noopener">
-              <div class="project-head">
-                <span class="project-name">~/signal-frontend</span>
-                <span class="badge badge-plain">dashboard</span>
-              </div>
-              <div class="project-desc">Consumer dashboard for Signal-to-Noise — public feed, filters, semantic search &amp; article highlights, with Clerk-gated onboarding, preferences &amp; bookmarks.</div>
-              <div class="project-note">App Router · Turbopack · dark mode</div>
-              <div class="tag-row">
-                <span class="tag">Next.js 15</span><span class="tag">React 19</span><span class="tag">Tailwind</span><span class="tag">TanStack Query</span>
-              </div>
-            </a>
-
-            <a class="project-card" href="https://github.com/rohan-bhosale06/epoch-timestamp-converter" target="_blank" rel="noopener">
-              <div class="project-head">
-                <span class="project-name">~/epoch-timestamp-converter</span>
-                <span class="badge badge-amber">v1.0.0</span>
-              </div>
-              <div class="project-desc">Manifest V3 Chrome/Edge extension that detects Unix epoch timestamps on any page and converts them inline — append, tooltip or replace — without breaking layout.</div>
-              <div class="project-note">TreeWalker scan · MutationObserver · context-menu convert</div>
-              <div class="tag-row">
-                <span class="tag">JavaScript</span><span class="tag">MV3</span><span class="tag">Intl API</span>
-              </div>
-            </a>
-
-          </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section id="sec-skills" class="section">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>skills --all</span></div>
-
-          <div class="card card-tagged" style="padding-bottom:22px">
-            <span class="card-tag">─ proficiency ─</span>
-            <div class="bars">
-              <div class="bar-row"><span class="bar-label">AWS &amp; Serverless</span><span class="abar"><span class="br">[</span><span class="abar-fill">███████████████████████</span><span class="abar-empty">░</span><span class="br">]</span></span><span class="bar-val">95%</span></div>
-              <div class="bar-row"><span class="bar-label">Node.js &amp; TypeScript</span><span class="abar"><span class="br">[</span><span class="abar-fill">██████████████████████</span><span class="abar-empty">░░</span><span class="br">]</span></span><span class="bar-val">92%</span></div>
-              <div class="bar-row"><span class="bar-label">System Design</span><span class="abar"><span class="br">[</span><span class="abar-fill">█████████████████████</span><span class="abar-empty">░░░</span><span class="br">]</span></span><span class="bar-val">88%</span></div>
-              <div class="bar-row"><span class="bar-label">Testing &amp; TDD</span><span class="abar"><span class="br">[</span><span class="abar-fill">████████████████████</span><span class="abar-empty">░░░░</span><span class="br">]</span></span><span class="bar-val">85%</span></div>
-            </div>
-          </div>
-
-          <div class="skill-grid">
-            <div class="skill-box">
-              <div class="skill-title">// cloud &amp; infrastructure</div>
-              <div class="tag-row"><span class="tag">Lambda</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">S3</span><span class="tag">API Gateway</span><span class="tag">CloudWatch</span><span class="tag">X-Ray</span><span class="tag">ElastiCache</span><span class="tag">CloudFormation</span></div>
-            </div>
-            <div class="skill-box">
-              <div class="skill-title">// backend</div>
-              <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Next.js</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Serverless</span><span class="tag">JWT Auth</span></div>
-            </div>
-            <div class="skill-box">
-              <div class="skill-title">// languages &amp; data</div>
-              <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">Redis</span></div>
-            </div>
-            <div class="skill-box">
-              <div class="skill-title">// testing &amp; devops</div>
-              <div class="tag-row"><span class="tag">Jest</span><span class="tag">Mocha</span><span class="tag">TDD</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">CI/CD</span><span class="tag">New Relic</span><span class="tag">Git</span></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- GITHUB -->
-        <section id="sec-github" class="section">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>gh stats</span></div>
-
-          <div class="card card-tagged" style="margin-bottom:0">
-            <span class="card-tag">─ contributions ─</span>
-            <div class="stat-row-grid">
-              <div><div class="big-stat blue">4</div><div class="big-stat-label">public repositories</div></div>
-              <div><div class="big-stat green">TS</div><div class="big-stat-label">primary language</div></div>
-              <div><div class="big-stat amber">2</div><div class="big-stat-label">shipped products</div></div>
-              <div><div class="big-stat green">187</div><div class="big-stat-label">tests (ide-sync)</div></div>
-            </div>
-            <div class="lang-bars">
-              <div class="lang-row"><span class="lang-label">TypeScript</span><span class="abar"><span class="br">[</span><span class="abar-fill" style="color:oklch(0.7 0.13 235);text-shadow:none">█████████████████</span><span class="abar-empty">░░░░░░░</span><span class="br">]</span></span><span class="lang-val">72%</span></div>
-              <div class="lang-row"><span class="lang-label">JavaScript</span><span class="abar"><span class="br">[</span><span class="abar-fill" style="color:oklch(0.82 0.14 90);text-shadow:none">█████</span><span class="abar-empty">░░░░░░░░░░░░░░░░░░░</span><span class="br">]</span></span><span class="lang-val">20%</span></div>
-              <div class="lang-row"><span class="lang-label">Other</span><span class="abar"><span class="br">[</span><span class="abar-fill" style="color:oklch(0.6 0.02 255);text-shadow:none">██</span><span class="abar-empty">░░░░░░░░░░░░░░░░░░░░░░</span><span class="br">]</span></span><span class="lang-val">8%</span></div>
-            </div>
-            <div class="contrib-scroll">
-              <img class="contrib-img" id="contribImg" src="https://ghchart.rshah.org/34d399/rohan-bhosale06" alt="Rohan Bhosale's real GitHub contribution graph" loading="lazy">
-            </div>
-            <div class="contrib-note">// live contribution graph &amp; repo data from <a href="https://github.com/rohan-bhosale06" target="_blank" rel="noopener">github.com/rohan-bhosale06</a></div>
-          </div>
-        </section>
-
-        <!-- EDUCATION -->
-        <section id="sec-education" class="section">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>cat education.txt</span></div>
-          <div class="edu-list">
-            <div class="edu-row">
-              <div><div class="edu-title">M.Sc. Computer Science</div><div class="edu-sub">Savitribai Phule Pune University · Pune, IN</div></div>
-              <div class="edu-date">2018 — 2020</div>
-            </div>
-            <div class="edu-row">
-              <div><div class="edu-title">B.Sc. Computer Science</div><div class="edu-sub">Modern College, Ganeshkhind · Pune, IN</div></div>
-              <div class="edu-date">2015 — 2018</div>
-            </div>
-            <div class="edu-cert">
-              <span class="check">✓</span><span>AWS Certified Developer — Associate</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- NOW -->
-        <section id="sec-now" class="section">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>cat now.md</span></div>
-          <div class="card card-tagged" style="padding-bottom:20px">
-            <span class="card-tag">─ now ─</span>
-            <ul class="now-list">
-              <li>Building serverless subscription systems at scale on AWS at TCS.</li>
-              <li>Going deeper on event-driven architecture &amp; platform reliability.</li>
-              <li>Open to senior backend / platform engineering roles.</li>
-            </ul>
-          </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="sec-contact" class="section" style="margin-bottom:14px">
-          <div class="prompt-line"><span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span><span>./contact.sh</span></div>
-          <div class="contact-grid">
-            <a class="contact-card" href="mailto:rohanbbhosale06@gmail.com"><div class="stat-label">email</div><div class="contact-val">rohanbbhosale06@gmail.com</div></a>
-            <a class="contact-card" href="tel:+601169404106"><div class="stat-label">phone</div><div class="contact-val">+60 11-6940 4106</div></a>
-            <a class="contact-card" href="https://www.linkedin.com/in/rohan-bhosale-708876155" target="_blank" rel="noopener"><div class="stat-label">linkedin</div><div class="contact-val">rohan-bhosale</div></a>
-            <div class="contact-card contact-static"><div class="stat-label">location</div><div class="contact-val">Kuala Lumpur, MY</div></div>
-          </div>
-          <div class="outro">— end of output. type <span class="hl-green">help</span> to jump anywhere —</div>
-        </section>
-
-      </main>
-    </div>
-
-    <!-- command bar -->
-    <div class="cmdbar">
-      <div class="status-line" id="statusLine" hidden></div>
-      <div class="cmd-row">
-        <span class="p-user">rohan@kl</span><span class="p-colon">:</span><span class="p-path">~</span><span class="p-colon">$</span>
-        <input id="cmdInput" placeholder="type a command — try 'help' · tab completes" spellcheck="false" autocomplete="off">
-        <span class="caret"></span>
-      </div>
-    </div>
-
-    <!-- tmux-style status bar -->
-    <div class="tmuxbar">
-      <span class="tmux-session">portfolio</span>
-      <span class="tmux-win">0:main*</span>
-      <span class="tmux-hints">[1-8] jump · [/] cmd · [j/k] scroll · [g/G] top/end</span>
-      <span class="tmux-right">rohan@kl · KL <span id="clock">--:--:--</span></span>
-    </div>
-
+<header class="topbar">
+  <button class="ident" type="button" data-target="about"><span class="ident-mark" aria-hidden="true">RB</span><span class="ident-host">rohan@kl</span></button>
+  <div class="avail"><span class="pulse"></span>available<span class="avail-more">&nbsp;for work</span></div>
+  <div class="topbar-links">
+    <a href="https://github.com/rohan-bhosale06" target="_blank" rel="noopener">github</a>
+    <a href="https://www.linkedin.com/in/rohan-bhosale-708876155" target="_blank" rel="noopener">linkedin</a>
+    <a href="mailto:rohanbbhosale06@gmail.com">email</a>
   </div>
+  <div class="clock">KL <span id="clock">--:--:--</span></div>
+</header>
+
+<div class="shell">
+  <nav class="rail" id="nav" aria-label="Sections">
+    <span class="rail-track" aria-hidden="true"><span class="rail-fill" id="railFill"></span></span>
+    <button class="nav-item" type="button" data-target="about"><kbd>1</kbd><span>about</span></button>
+    <button class="nav-item" type="button" data-target="experience"><kbd>2</kbd><span>experience</span></button>
+    <button class="nav-item" type="button" data-target="projects"><kbd>3</kbd><span>projects</span></button>
+    <button class="nav-item" type="button" data-target="skills"><kbd>4</kbd><span>skills</span></button>
+    <button class="nav-item" type="button" data-target="github"><kbd>5</kbd><span>github</span></button>
+    <button class="nav-item" type="button" data-target="education"><kbd>6</kbd><span>education</span></button>
+    <button class="nav-item" type="button" data-target="now"><kbd>7</kbd><span>now</span></button>
+    <button class="nav-item" type="button" data-target="contact"><kbd>8</kbd><span>contact</span></button>
+    <p class="rail-keys"><kbd>/</kbd> command<br><kbd>j</kbd> <kbd>k</kbd> scroll<br><kbd>?</kbd> help</p>
+  </nav>
+
+  <main class="main" id="main">
+
+    <!-- ABOUT -->
+    <section id="sec-about" class="hero">
+      <div class="boot" id="boot" aria-hidden="true"></div>
+      <h1 class="hero-name" id="heroName"><span>Rohan</span> <span>Bhosale</span></h1>
+      <div class="hero-body">
+        <div class="hero-copy">
+          <p class="hero-tag">Software engineer. REST APIs and AWS serverless, 6+ years.</p>
+          <p class="hero-blurb">Results-driven software engineer specializing in REST API development and AWS cloud architecture for OTT / streaming platforms. I design and ship serverless subscription systems serving 1.5M+ users, cut operational cost by 60% through infrastructure optimization, and lead integrations with major streaming partners — all while keeping code quality high through test-driven development.</p>
+        </div>
+        <figure class="sys">
+          <canvas id="sys" role="img" aria-label="Animated diagram of a subscription request travelling from users through API Gateway and Lambda, to ElastiCache, DynamoDB and SQS, and out to streaming partners."></canvas>
+          <figcaption id="sysCap">A subscription request, simplified. Pick a node to see what it does.</figcaption>
+        </figure>
+      </div>
+      <dl class="readout">
+        <div><dt>location</dt><dd>Kuala Lumpur, MY</dd></div>
+        <div><dt>focus</dt><dd>Serverless backend</dd></div>
+        <div><dt>scale</dt><dd>1.5M+ users</dd></div>
+        <div><dt>cert</dt><dd>AWS Dev Associate</dd></div>
+      </dl>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="sec-experience" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> cat experience.log</p>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Software Engineer</h3>
+          <div class="entry-date">Apr 2022 — Present</div>
+        </div>
+        <div class="entry-sub">Tata Consultancy Services (TCS) · Kuala Lumpur, MY</div>
+        <ul class="entry-list">
+          <li>Architected a unified subscription-lifecycle platform (activation, enrollment, suspension, renewal, termination) for OTT services serving 1.5M+ Astro users.</li>
+          <li>Led integration with 6+ premium OTT partners incl. Netflix, Disney+, HBO GO, IQIYI &amp; TVB — designing seamless API integration points.</li>
+          <li>Engineered serverless solutions on AWS Lambda, DynamoDB, SQS, API Gateway, ElastiCache &amp; CloudWatch — <span class="hl-green">60% reduction</span> in operational cost.</li>
+          <li>Designed a key-rotation lifecycle: three-phase state machine with configurable grace periods and zero-downtime JWT credential transitions.</li>
+          <li>Architected a configuration layer with customizable rule sets to govern subscription workflows — flexible, partner-specific logic without code changes.</li>
+          <li>Implemented Redis caching + New Relic APM, cutting API response times to <span class="hl-green">under 500ms</span>.</li>
+          <li>Established integration testing protocols with Jest &amp; Mocha, ensuring code reliability prior to production deployment.</li>
+          <li><span class="hl-green">Excellence Award</span> for Project Delivery — recognized for consistently meeting aggressive timelines on-time.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Junior Software Engineer</h3>
+          <div class="entry-date">Dec 2019 — Mar 2022</div>
+        </div>
+        <div class="entry-sub">Angular Minds · Pune, IN</div>
+        <ul class="entry-list">
+          <li>Built robust backend applications in JavaScript, Node.js, TypeScript, Express &amp; MongoDB.</li>
+          <li>Led migration of legacy .NET APIs to modern Node.js — <span class="hl-green">30% efficiency gain</span> within 6 months.</li>
+          <li>Established API testing strategies and CI/CD pipelines to accelerate release cycles.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="sec-projects" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> cat ~/work/projects.log</p>
+      <h2>Projects</h2>
+      <div class="section-sub">internal systems · Tata Consultancy Services (TCS) · proprietary, no public repo</div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Digital Entitlement System (DES-2)</h3>
+          <span class="badge">internal · TCS</span>
+        </div>
+        <div class="entry-sub">Astro Malaysia · OTT subscription platform</div>
+        <ul class="entry-list">
+          <li>Developed a sophisticated middleware platform integrating with multiple OTT platforms to manage subscription services for 1.5M+ Astro users.</li>
+          <li>Implemented and maintained API connections with Netflix, Disney+, IQIYI, HBO GO, TVB, VIU &amp; other premium streaming services.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Node.js</span><span class="tag">AWS Lambda</span><span class="tag">DynamoDB</span><span class="tag">API Gateway</span><span class="tag">Redis</span><span class="tag">JWT Auth</span>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3 class="entry-title">Quotation Manager — Legacy Modernization</h3>
+          <span class="badge">internal · TCS</span>
+        </div>
+        <div class="entry-sub">.NET → Node.js migration &amp; database redesign</div>
+        <ul class="entry-list">
+          <li>Spearheaded migration of legacy .NET APIs to a Node.js architecture, redesigning the database schema and API structure.</li>
+          <li>Optimized data access patterns — <span class="hl-green">30% faster</span> response times.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Node.js</span><span class="tag">.NET Migration</span><span class="tag">REST APIs</span><span class="tag">Database Redesign</span>
+        </div>
+      </div>
+
+      <p class="prompt-line prompt-sub"><span class="p-colon">$</span> gh repo list rohan-bhosale06</p>
+      <h3 class="sub-h">Open source</h3>
+      <div class="section-sub">personal &amp; open-source · total 4 public repositories</div>
+      <div class="project-grid">
+
+        <a class="project-card lit" href="https://github.com/rohan-bhosale06/signal-backend" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="project-name">~/signal-backend</span>
+            <span class="badge">AI engine</span>
+          </div>
+          <div class="project-desc">Scraper &amp; AI processing engine for <span class="emph">Signal-to-Noise</span> — a curated tech digest. Two-tier GPT-4o-mini noise filter, structured highlights &amp; semantic search over pgvector (HNSW).</div>
+          <div class="project-note">9 scrapers · BullMQ workers · Clerk auth · rate limiting</div>
+          <div class="tag-row">
+            <span class="tag">Bun</span><span class="tag">Elysia</span><span class="tag">Drizzle</span><span class="tag">Postgres+pgvector</span><span class="tag">OpenAI</span>
+          </div>
+        </a>
+
+        <a class="project-card lit" href="https://github.com/rohan-bhosale06/ide-sync" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="project-name">~/ide-sync</span>
+            <span class="badge">v0.5.0</span>
+          </div>
+          <div class="project-desc">CLI that syncs extensions <span class="emph">and full IDE config</span> across VS Code-family editors (Cursor, Windsurf, Kiro…) with a background daemon, comment-preserving 3-way merge &amp; fork-translation.</div>
+          <div class="project-note">watch daemon · OS service install · 187 tests</div>
+          <div class="tag-row">
+            <span class="tag">TypeScript</span><span class="tag">Commander</span><span class="tag">chokidar</span><span class="tag">simple-git</span>
+          </div>
+        </a>
+
+        <a class="project-card lit" href="https://github.com/rohan-bhosale06/signal-frontend" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="project-name">~/signal-frontend</span>
+            <span class="badge">dashboard</span>
+          </div>
+          <div class="project-desc">Consumer dashboard for Signal-to-Noise — public feed, filters, semantic search &amp; article highlights, with Clerk-gated onboarding, preferences &amp; bookmarks.</div>
+          <div class="project-note">App Router · Turbopack · dark mode</div>
+          <div class="tag-row">
+            <span class="tag">Next.js 15</span><span class="tag">React 19</span><span class="tag">Tailwind</span><span class="tag">TanStack Query</span>
+          </div>
+        </a>
+
+        <a class="project-card lit" href="https://github.com/rohan-bhosale06/epoch-timestamp-converter" target="_blank" rel="noopener">
+          <div class="project-head">
+            <span class="project-name">~/epoch-timestamp-converter</span>
+            <span class="badge">v1.0.0</span>
+          </div>
+          <div class="project-desc">Manifest V3 Chrome/Edge extension that detects Unix epoch timestamps on any page and converts them inline — append, tooltip or replace — without breaking layout.</div>
+          <div class="project-note">TreeWalker scan · MutationObserver · context-menu convert</div>
+          <div class="tag-row">
+            <span class="tag">JavaScript</span><span class="tag">MV3</span><span class="tag">Intl API</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="sec-skills" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> skills --all</p>
+      <h2>Skills</h2>
+
+      <div class="entry">
+        <div class="meters">
+          <div class="meter" style="--v:95"><span class="meter-label">AWS &amp; Serverless</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">95%</span></div>
+          <div class="meter" style="--v:92"><span class="meter-label">Node.js &amp; TypeScript</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">92%</span></div>
+          <div class="meter" style="--v:88"><span class="meter-label">System Design</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">88%</span></div>
+          <div class="meter" style="--v:85"><span class="meter-label">Testing &amp; TDD</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">85%</span></div>
+        </div>
+      </div>
+
+      <div class="skill-grid">
+        <div class="skill-box">
+          <h3 class="skill-title">cloud &amp; infrastructure</h3>
+          <div class="tag-row"><span class="tag">Lambda</span><span class="tag">DynamoDB</span><span class="tag">SQS</span><span class="tag">S3</span><span class="tag">API Gateway</span><span class="tag">CloudWatch</span><span class="tag">X-Ray</span><span class="tag">ElastiCache</span><span class="tag">CloudFormation</span></div>
+        </div>
+        <div class="skill-box">
+          <h3 class="skill-title">backend</h3>
+          <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Next.js</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Serverless</span><span class="tag">JWT Auth</span></div>
+        </div>
+        <div class="skill-box">
+          <h3 class="skill-title">languages &amp; data</h3>
+          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">Redis</span></div>
+        </div>
+        <div class="skill-box">
+          <h3 class="skill-title">testing &amp; devops</h3>
+          <div class="tag-row"><span class="tag">Jest</span><span class="tag">Mocha</span><span class="tag">TDD</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">CI/CD</span><span class="tag">New Relic</span><span class="tag">Git</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB -->
+    <section id="sec-github" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> gh stats</p>
+      <h2>GitHub</h2>
+
+      <div class="entry">
+        <div class="stat-row-grid">
+          <div><div class="big-stat">4</div><div class="big-stat-label">public repositories</div></div>
+          <div><div class="big-stat">TS</div><div class="big-stat-label">primary language</div></div>
+          <div><div class="big-stat">2</div><div class="big-stat-label">shipped products</div></div>
+          <div><div class="big-stat">187</div><div class="big-stat-label">tests (ide-sync)</div></div>
+        </div>
+        <div class="meters">
+          <div class="meter" style="--v:72"><span class="meter-label">TypeScript</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">72%</span></div>
+          <div class="meter" style="--v:20"><span class="meter-label">JavaScript</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">20%</span></div>
+          <div class="meter" style="--v:8"><span class="meter-label">Other</span><span class="meter-track" aria-hidden="true"><span></span></span><span class="meter-val">8%</span></div>
+        </div>
+        <div class="contrib-scroll">
+          <img class="contrib-img" id="contribImg" src="https://ghchart.rshah.org/0a6b4e/rohan-bhosale06" alt="Rohan Bhosale's real GitHub contribution graph" loading="lazy">
+        </div>
+        <div class="contrib-note">Live contribution graph &amp; repo data from <a href="https://github.com/rohan-bhosale06" target="_blank" rel="noopener">github.com/rohan-bhosale06</a></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="sec-education" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> cat education.txt</p>
+      <h2>Education</h2>
+      <div class="edu-list">
+        <div class="edu-row">
+          <div><div class="edu-title">M.Sc. Computer Science</div><div class="edu-sub">Savitribai Phule Pune University · Pune, IN</div></div>
+          <div class="edu-date">2018 — 2020</div>
+        </div>
+        <div class="edu-row">
+          <div><div class="edu-title">B.Sc. Computer Science</div><div class="edu-sub">Modern College, Ganeshkhind · Pune, IN</div></div>
+          <div class="edu-date">2015 — 2018</div>
+        </div>
+        <div class="edu-cert">
+          <span class="check">✓</span><span>AWS Certified Developer — Associate</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOW -->
+    <section id="sec-now" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> cat now.md</p>
+      <h2>Now</h2>
+      <div class="entry">
+        <ul class="now-list">
+          <li>Building serverless subscription systems at scale on AWS at TCS.</li>
+          <li>Going deeper on event-driven architecture &amp; platform reliability.</li>
+          <li>Open to senior backend / platform engineering roles.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="sec-contact" class="section">
+      <p class="prompt-line"><span class="p-colon">$</span> ./contact.sh</p>
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <a class="contact-card lit" href="mailto:rohanbbhosale06@gmail.com"><div class="stat-label">email</div><div class="contact-val">rohanbbhosale06@gmail.com</div></a>
+        <a class="contact-card lit" href="tel:+601169404106"><div class="stat-label">phone</div><div class="contact-val">+60 11-6940 4106</div></a>
+        <a class="contact-card lit" href="https://www.linkedin.com/in/rohan-bhosale-708876155" target="_blank" rel="noopener"><div class="stat-label">linkedin</div><div class="contact-val">rohan-bhosale</div></a>
+        <div class="contact-card contact-static"><div class="stat-label">location</div><div class="contact-val">Kuala Lumpur, MY</div></div>
+      </div>
+      <div class="outro">End of output. Type <span class="hl-green">help</span> to jump anywhere. v4.0.0</div>
+    </section>
+  </main>
 </div>
 
-<script src="script.js"></script>
+<!-- command dock -->
+<div class="dock">
+  <div class="dock-out" id="statusLine" role="status" hidden></div>
+  <label class="cmd-row">
+    <span class="p-user">rohan@kl</span><span class="p-path">~</span><span class="p-colon">$</span>
+    <input id="cmdInput" aria-label="Command line" placeholder="type 'help'" spellcheck="false" autocomplete="off" autocapitalize="off">
+    <kbd class="cmd-key">/</kbd>
+  </label>
+</div>
+
+<script src="system.js?v=4.0.3"></script>
+<script src="script.js?v=4.0.3"></script>
 </body>
 </html>
