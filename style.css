@@ -198,7 +198,6 @@ a.lit:hover .project-name { color: var(--ion); }
 .edu-cert { display: flex; gap: 12px; padding: 20px 0; border-block: 1px solid var(--line); color: var(--ion); }
 .now-list { font-size: 16px; gap: 16px; color: var(--ice); }
 .contact-card { padding: 20px 22px; }
-.contact-cv { grid-column: 1 / -1; }
 .contact-static { border-radius: 12px; box-shadow: inset 0 0 0 1px var(--line); }
 .contact-val { margin-top: 4px; font-size: 15px; color: var(--ice); overflow-wrap: anywhere; }
 .outro { margin-top: 40px; font-size: 12.5px; color: var(--dim); }
@@ -244,7 +243,7 @@ a.lit:hover .project-name { color: var(--ion); }
 }
 @media (max-width: 760px) {
   .topbar { gap: 16px; padding: 0 18px; }
-  .ident-host, .clock, .avail-more { display: none; }
+  .ident-host, .clock, .avail-more, .top-email { display: none; }
   .avail { font-size: 12px; }
   .topbar-links { gap: 16px; }
   .shell { padding: 0 18px; }
