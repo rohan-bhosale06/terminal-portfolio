@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4.0.3">
+<link rel="stylesheet" href="style.css?v=4.1.0">
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -64,6 +64,7 @@
         <div class="hero-copy">
           <p class="hero-tag">Software engineer. REST APIs and AWS serverless, 6+ years.</p>
           <p class="hero-blurb">Results-driven software engineer specializing in REST API development and AWS cloud architecture for OTT / streaming platforms. I design and ship serverless subscription systems serving 1.5M+ users, cut operational cost by 60% through infrastructure optimization, and lead integrations with major streaming partners — all while keeping code quality high through test-driven development.</p>
+          <a class="cv-link" id="cvLink" href="rohan-bhosale-resume.pdf" download>Download CV <span>PDF</span></a>
         </div>
         <figure class="sys">
           <canvas id="sys" role="img" aria-label="Animated diagram of a subscription request travelling from users through API Gateway and Lambda, to ElastiCache, DynamoDB and SQS, and out to streaming partners."></canvas>
@@ -91,11 +92,14 @@
         <div class="entry-sub">Tata Consultancy Services (TCS) · Kuala Lumpur, MY</div>
         <ul class="entry-list">
           <li>Architected a unified subscription-lifecycle platform (activation, enrollment, suspension, renewal, termination) for OTT services serving 1.5M+ Astro users.</li>
+          <li>Planned and implemented the <span class="hl-green">migration of Astro customers</span> across Malaysia to the new Disney platform.</li>
           <li>Led integration with 6+ premium OTT partners incl. Netflix, Disney+, HBO GO, IQIYI &amp; TVB — designing seamless API integration points.</li>
           <li>Engineered serverless solutions on AWS Lambda, DynamoDB, SQS, API Gateway, ElastiCache &amp; CloudWatch — <span class="hl-green">60% reduction</span> in operational cost.</li>
           <li>Designed a key-rotation lifecycle: three-phase state machine with configurable grace periods and zero-downtime JWT credential transitions.</li>
           <li>Architected a configuration layer with customizable rule sets to govern subscription workflows — flexible, partner-specific logic without code changes.</li>
-          <li>Implemented Redis caching + New Relic APM, cutting API response times to <span class="hl-green">under 500ms</span>.</li>
+          <li>Built a scalable scheduled execution service for automated subscription processing, reducing manual intervention.</li>
+          <li>Implemented Redis caching with strategic invalidation, cutting API response times to <span class="hl-green">under 500ms</span>.</li>
+          <li>Integrated New Relic APM for observability, building performance dashboards and automated alerting.</li>
           <li>Established integration testing protocols with Jest &amp; Mocha, ensuring code reliability prior to production deployment.</li>
           <li><span class="hl-green">Excellence Award</span> for Project Delivery — recognized for consistently meeting aggressive timelines on-time.</li>
         </ul>
@@ -119,7 +123,7 @@
     <section id="sec-projects" class="section">
       <p class="prompt-line"><span class="p-colon">$</span> cat ~/work/projects.log</p>
       <h2>Projects</h2>
-      <div class="section-sub">internal systems · Tata Consultancy Services (TCS) · proprietary, no public repo</div>
+      <div class="section-sub">internal systems · TCS and Angular Minds · proprietary, no public repo</div>
 
       <div class="entry">
         <div class="entry-head">
@@ -139,7 +143,7 @@
       <div class="entry">
         <div class="entry-head">
           <h3 class="entry-title">Quotation Manager — Legacy Modernization</h3>
-          <span class="badge">internal · TCS</span>
+          <span class="badge">internal · Angular Minds</span>
         </div>
         <div class="entry-sub">.NET → Node.js migration &amp; database redesign</div>
         <ul class="entry-list">
@@ -228,11 +232,11 @@
         </div>
         <div class="skill-box">
           <h3 class="skill-title">backend</h3>
-          <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Next.js</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Serverless</span><span class="tag">JWT Auth</span></div>
+          <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Bun</span><span class="tag">Express</span><span class="tag">Next.js</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Serverless</span><span class="tag">JWT Auth</span></div>
         </div>
         <div class="skill-box">
-          <h3 class="skill-title">languages &amp; data</h3>
-          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">MongoDB</span><span class="tag">Redis</span></div>
+          <h3 class="skill-title">languages, data &amp; AI</h3>
+          <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL/pgvector</span><span class="tag">Redis</span><span class="tag">OpenAI API</span></div>
         </div>
         <div class="skill-box">
           <h3 class="skill-title">testing &amp; devops</h3>
@@ -302,12 +306,13 @@
       <p class="prompt-line"><span class="p-colon">$</span> ./contact.sh</p>
       <h2>Contact</h2>
       <div class="contact-grid">
+        <a class="contact-card contact-cv lit" href="rohan-bhosale-resume.pdf" download><div class="stat-label">cv</div><div class="contact-val">Download CV (PDF)</div></a>
         <a class="contact-card lit" href="mailto:rohanbbhosale06@gmail.com"><div class="stat-label">email</div><div class="contact-val">rohanbbhosale06@gmail.com</div></a>
         <a class="contact-card lit" href="tel:+601169404106"><div class="stat-label">phone</div><div class="contact-val">+60 11-6940 4106</div></a>
         <a class="contact-card lit" href="https://www.linkedin.com/in/rohan-bhosale-708876155" target="_blank" rel="noopener"><div class="stat-label">linkedin</div><div class="contact-val">rohan-bhosale</div></a>
         <div class="contact-card contact-static"><div class="stat-label">location</div><div class="contact-val">Kuala Lumpur, MY</div></div>
       </div>
-      <div class="outro">End of output. Type <span class="hl-green">help</span> to jump anywhere. v4.0.0</div>
+      <div class="outro">End of output. Type <span class="hl-green">help</span> to jump anywhere. v4.1.0</div>
     </section>
   </main>
 </div>
@@ -322,7 +327,7 @@
   </label>
 </div>
 
-<script src="system.js?v=4.0.3"></script>
-<script src="script.js?v=4.0.3"></script>
+<script src="system.js?v=4.1.0"></script>
+<script src="script.js?v=4.1.0"></script>
 </body>
 </html>

@@ -184,7 +184,7 @@
   // ---- commands ----
   const HELP =
 `sections  ${SECTIONS.join(' · ')}
-extras    date · pwd · echo <msg> · history · matrix · reboot · uname · ping · clear
+extras    cv · date · pwd · echo <msg> · history · matrix · reboot · uname · ping · clear
 keys      [1-8] jump · [/] focus · [j/k] scroll · [g/G] top/end
           [tab] complete · [esc] close`;
 
@@ -214,6 +214,7 @@ keys      [1-8] jump · [/] focus · [j/k] scroll · [g/G] top/end
     if (lc === 'rm' || lc.startsWith('rm ')) { setStatus('rm: cannot remove: portfolio is read-only (nice try)', 'err', c); return; }
     if (['exit', 'quit', ':q', ':q!', ':wq'].includes(lc)) { setStatus("you can't escape the portfolio.", 'muted', c); return; }
     if (lc === 'date') { setStatus(new Date().toLocaleString('en-GB', { timeZone: 'Asia/Kuala_Lumpur', dateStyle: 'full', timeStyle: 'long' }), 'muted', c); return; }
+    if (lc === 'cv' || lc === 'resume') { $('cvLink').click(); setStatus('downloading rohan-bhosale-resume.pdf', 'ok', c, 4000); return; }
     if (lc === 'pwd') { setStatus('/home/rohan/portfolio', 'muted', c); return; }
     if (lc.startsWith('echo ')) { setStatus(c.slice(5), 'muted', c); return; }
     if (lc === 'history') {
@@ -234,7 +235,7 @@ keys      [1-8] jump · [/] focus · [j/k] scroll · [g/G] top/end
 
   const CANDIDATES = [...new Set([
     ...SECTIONS,
-    'help', 'clear', 'date', 'pwd', 'history', 'matrix', 'matrix off', 'reboot', 'neofetch', 'uname', 'ping', 'echo ',
+    'help', 'cv', 'resume', 'clear', 'date', 'pwd', 'history', 'matrix', 'matrix off', 'reboot', 'neofetch', 'uname', 'ping', 'echo ',
     ...Object.keys(ALIAS),
   ])];
 
