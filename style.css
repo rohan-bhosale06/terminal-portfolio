@@ -253,7 +253,9 @@ a.lit:hover .project-name { color: var(--ion); }
   .hero-name span { display: block; }
   .hero-name.play span { display: block; }
   .hero-body { display: flex; flex-direction: column; }
-  .hero-copy { padding: 22px 0 0; align-self: auto; }
+  .hero-copy { padding: 22px 0 0; align-self: auto; display: flex; flex-direction: column; align-items: flex-start; }
+  .hero-blurb { order: 1; }
+  .cv-link { margin: 4px 0 24px; }
   #sys { height: 78vw; max-height: 440px; }
   .sys figcaption { text-align: left; min-height: 40px; }
   .readout { grid-template-columns: 1fr 1fr; justify-content: stretch; }
